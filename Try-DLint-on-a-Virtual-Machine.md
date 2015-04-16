@@ -1,4 +1,4 @@
-This manual shows you step by step how to try DLint on a virtual machine.
+This manual shows you step by step how to try DLint on a virtual machine. Due to some issues from Selenium, using DLint on a Mac OS 10+ is strongly recommended.
 
 ## Step 1. Get the Software and the Image
 
