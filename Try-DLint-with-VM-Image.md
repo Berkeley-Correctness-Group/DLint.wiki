@@ -1,6 +1,6 @@
 This manual shows you step by step how to try DLint on a virtual machine.
 
-## Step 1. Get the Software and Data
+## Step 1. Get the Software and the Image
 
 * Download and install the [VirtualBox software](https://www.virtualbox.org/wiki/Downloads) for your OS.
 * Download and decompress the [VirtualBox Image](https://github.com/Berkeley-Correctness-Group/DLint#try-dlint-on-virtualbox).
