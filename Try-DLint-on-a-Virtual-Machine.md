@@ -6,7 +6,7 @@ This manual is a step-by-step guide on trying DLint on a virtual machine. Due to
 * Download and decompress the [VirtualBox Image](https://github.com/Berkeley-Correctness-Group/DLint#try-dlint-on-virtualbox).
 
 ## Step 2. Create the VM
-* Open the VirtualBox software installed, click the "New" button to create a new virtual machine.
+* Open the VirtualBox software and click the "New" button to create a new virtual machine.
 
 **Note:** choose ```Linux``` and ```Ubuntu (64bit)```. Make sure that your OS supports 64-bit hardware visualization.
 
