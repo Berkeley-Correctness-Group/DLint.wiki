@@ -1,4 +1,3 @@
-##DLint Checkers
 Generated on Sun Jan 25 2015 20:12:27 GMT-0800 (PST)
 
 **Summary**: 23x <span style='background-color:LawnGreen'>NeedDynamic</span>, 9x <span style='background-color:Gold'>MayNeedDynamic</span>, 29x <span style='background-color:LightBlue'>SingleEventPattern</span>, 2x <span style='background-color:LightCyan'>MultiEventPattern</span>, 4x <span style='background-color:Coral'>CanCheckStatically</span>, 7x <span style='background-color:IndianRed'>Obsolete</span>
