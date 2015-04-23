@@ -1,6 +1,3 @@
-DLint Developer Guide
-----------------------
-
 ### Adding New Analyses
 To add a new analysis:  
 
