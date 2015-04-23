@@ -13,3 +13,6 @@ A [technical report](http://www.eecs.berkeley.edu/Pubs/TechRpts/2015/EECS-2015-5
 
 #### Install DLint Manually
 [How to install DLint Manually](https://github.com/Berkeley-Correctness-Group/DLint/wiki/Install-DLint-Manually)
+
+#### Developer Guide
+If you are interested in extending DLint framework, see this [wiki page](https://github.com/Berkeley-Correctness-Group/DLint/wiki/DLint-Developer-Guide).
