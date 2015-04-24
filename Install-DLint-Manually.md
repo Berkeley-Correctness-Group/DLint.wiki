@@ -48,6 +48,7 @@ npm install cli
 npm install stats
 npm install jshint
 npm install doctrine
+npm install xmldom
 npm install jsdom@3.1.2
 npm install node-js-beautify
 npm install google-search-scraper
