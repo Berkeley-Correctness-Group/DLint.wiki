@@ -1,5 +1,3 @@
-DLint Wiki Page
------------------
 
 #### Introduction
 
