@@ -5,10 +5,7 @@ JavaScript is becoming one of the most popular languages, yet it is known for it
 
 **Authors:** Liang Gong, Michael Pradel, Manu Sridharan and Koushik Sen  
 
-[Preprint](http://mp.binaervarianz.de/issta2015.pdf) in [ISSTA'15](http://issta2015.cs.uoregon.edu/).  
-[Presentation Slides](http://www.slideshare.net/JacksonGL/issta15-d-lintv3finalpublic)
-
-An earlier [technical report](http://www.eecs.berkeley.edu/Pubs/TechRpts/2015/EECS-2015-5.pdf) is available.
+**Resources:** [Preprint](http://mp.binaervarianz.de/issta2015.pdf) in [ISSTA'15](http://issta2015.cs.uoregon.edu/) | [Presentation Slides](http://www.slideshare.net/JacksonGL/issta15-d-lintv3finalpublic) | [technical report](http://www.eecs.berkeley.edu/Pubs/TechRpts/2015/EECS-2015-5.pdf)
 
 #### Try DLint on a VM
 [A step-by-step guide for trying DLint on a virtual machine.](https://github.com/Berkeley-Correctness-Group/DLint/wiki/Try-DLint-on-a-Virtual-Machine)
