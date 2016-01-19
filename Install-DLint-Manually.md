@@ -75,7 +75,7 @@ javac -d thirdparty -cp thirdparty/selenium-server-standalone-2.41.0.jar `pwd`/s
 ```
 
 **Step 4:**
-Intall the warning viewer for DLint:
+Install the GUI warning viewer for DLint:
 ```
 cd ..
 git clone https://github.com/JacksonGL/noide.git
