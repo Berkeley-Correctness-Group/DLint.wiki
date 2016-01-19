@@ -41,7 +41,7 @@ If you have a fresh installation of Ubuntu, you can install all the requirements
 ### Manually Install DLint in 4 Steps
 
 **Step 1:**
-execute the following commands to install everything you need to run DLint:
+execute the following commands to install basic libraries for DLint:
 ```
 node src/js/install.js
 npm install cli
