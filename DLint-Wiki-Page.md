@@ -10,8 +10,8 @@ JavaScript is becoming one of the most popular languages, yet it is known for it
 #### Try DLint on a VM
 [A step-by-step guide for trying DLint on a virtual machine.](https://github.com/Berkeley-Correctness-Group/DLint/wiki/Try-DLint-on-a-Virtual-Machine)
 
-#### Install DLint Manually
-[How to install DLint Manually](https://github.com/Berkeley-Correctness-Group/DLint/wiki/Install-DLint-Manually)
+#### Install DLint
+[Install DLint](https://github.com/Berkeley-Correctness-Group/DLint#install-dlint)
 
 #### Developer Guide
 If you are interested in extending DLint framework, see this [wiki page](https://github.com/Berkeley-Correctness-Group/DLint/wiki/DLint-Developer-Guide).
