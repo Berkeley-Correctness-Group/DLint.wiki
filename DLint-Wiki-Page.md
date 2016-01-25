@@ -11,7 +11,7 @@ JavaScript is becoming one of the most popular languages, yet it is known for it
 [A step-by-step guide for trying DLint on a virtual machine.](https://github.com/Berkeley-Correctness-Group/DLint/wiki/Try-DLint-on-a-Virtual-Machine)
 
 #### Install DLint
-Make sure that you have node.js, python and git installed on your Mac OS, and [Install DLint](https://github.com/Berkeley-Correctness-Group/DLint#install-dlint)
+Make sure that you have [node.js](https://nodejs.org/en/), [python 2.7](https://www.python.org/download/releases/2.7/) and [git](https://git-scm.com/) installed on your Mac OS, and [Install DLint](https://github.com/Berkeley-Correctness-Group/DLint#install-dlint)
 
 #### Developer Guide
 If you are interested in extending DLint framework, see this [wiki page](https://github.com/Berkeley-Correctness-Group/DLint/wiki/DLint-Developer-Guide).
