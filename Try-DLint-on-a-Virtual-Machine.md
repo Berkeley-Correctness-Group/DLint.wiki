@@ -39,7 +39,7 @@ This manual is a step-by-step guide for trying DLint on a virtual machine. Due t
 
 ![](https://raw.githubusercontent.com/Berkeley-Correctness-Group/DLint/master/doc/image/Capture1.PNG)
 
-DLint will automatically open a Firefox browser and interact with it. Since DLint instruments the web page, the process may be a little bit slower than a usual web browsing experience. Please do not interact with the DLint-opened browser. DLint will automatically interacts with the web page.
+DLint will automatically open a Firefox browser and interact with it. Since DLint instruments the web page, the process may be a little bit slower than a usual web browsing experience. Please do not interact with the DLint-opened browser. DLint will automatically interact with the web page.
 
 ![](https://raw.githubusercontent.com/Berkeley-Correctness-Group/DLint/master/doc/image/Capture2.PNG)
 
